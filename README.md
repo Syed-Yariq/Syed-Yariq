@@ -41,4 +41,6 @@ Computer Science student at **Bahria University (Karachi)** building local AI ut
 ### 🛠️ Currently Working On
 
 <!-- START_LATEST_REPO -->
+> **[Multi-Threaded-Linux-Web-Server-C](https://github.com/Syed-Yariq/Multi-Threaded-Linux-Web-Server-C)** • `C` • *Last pushed: 2026-11-17*  
+> Multi-threaded Web Server with Logging and Live Statistics in C for Linux
 <!-- END_LATEST_REPO -->
