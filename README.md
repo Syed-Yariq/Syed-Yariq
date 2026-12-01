@@ -31,7 +31,7 @@ Computer Science student at **Bahria University (Karachi)** building local AI ut
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Syed-Yariq&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Yariq&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Syed-Yariq&theme=github_dark" />
+<img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Syed-Yariq&theme=github_dark" />
 
 </div>
