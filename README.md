@@ -4,7 +4,7 @@
 **Computer Science Undergrad • Applied AI • Systems & Full-Stack Dev**
 
 [![Email](https://img.shields.io/badge/Email-yariq878@gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yariq878@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-yariq-739b85321/)
 [![Location](https://img.shields.io/badge/Karachi,_Pakistan-161b22?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
