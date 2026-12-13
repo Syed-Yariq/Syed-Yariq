@@ -41,6 +41,6 @@ Computer Science student at **Bahria University (Karachi)** building local AI ut
 ### 🛠️ Currently Working On
 
 <!-- START_LATEST_REPO -->
-> **[Pixo](https://github.com/Syed-Yariq/Pixo)** • `Python` • *Last pushed: 2026-12-10*  
-> Native Windows Dynamic Island & Pixel Companion utility
+> **[realtime-object-detection](https://github.com/Syed-Yariq/realtime-object-detection)** • `Python` • *Last pushed: 2026-12-12*  
+> Active development in progress.
 <!-- END_LATEST_REPO -->
