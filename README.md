@@ -41,6 +41,6 @@ Computer Science student at **Bahria University (Karachi)** building local AI ut
 ### 🛠️ Currently Working On
 
 <!-- START_LATEST_REPO -->
-> **[realtime-object-detection](https://github.com/Syed-Yariq/realtime-object-detection)** • `Python` • *Last pushed: 2026-12-12*  
-> Active development in progress.
+> **[FocusSiren](https://github.com/Syed-Yariq/FocusSiren)** • `Python` • *Last pushed: 2026-12-17*  
+> 100% local, privacy-first Pomodoro timer & two-stage AI webcam distraction detector (MediaPipe + Ollama gemma4:e2b)
 <!-- END_LATEST_REPO -->
