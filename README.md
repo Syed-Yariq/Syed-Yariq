@@ -42,5 +42,5 @@ Computer Science student at **Bahria University (Karachi)** building local AI ut
 
 <!-- START_LATEST_REPO -->
 > **[FocusSiren](https://github.com/Syed-Yariq/FocusSiren)** • `Python` • *Last pushed: 2026-12-17*  
-> 100% local, privacy-first Pomodoro timer & two-stage AI webcam distraction detector (MediaPipe + Ollama gemma4:e2b)
+> [WIP - Not properly working yet] 100% local Pomodoro timer & two-stage webcam distraction detector (MediaPipe + Ollama)
 <!-- END_LATEST_REPO -->
