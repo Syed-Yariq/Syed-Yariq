@@ -2,7 +2,7 @@
 
 # Syed Yariq Bin Faisal
 **Computer Science Undergrad • Applied AI • Systems & Full-Stack Dev**
-* **Currently Away For Exams
+* **Currently Away For Exams**
 
 [![Email](https://img.shields.io/badge/Email-yariq878@gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yariq878@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-yariq-739b85321/)
